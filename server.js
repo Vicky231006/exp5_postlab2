@@ -12,7 +12,8 @@ app.get("/", (req , res) => {
     res.render("profile", {
         name : "Vicky",
         branch : "Computer Engineering",
-        year : "SE"
+        year : "SE",
+        roll_no: 10654
     })
 
 })
